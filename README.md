@@ -1,4 +1,4 @@
-# ecommerce_purchase_intent
+# ecommerce-purchase-intent
 Previsão de intenção de compra em e-commerce (EDA + ML) com o Online Shoppers Purchasing Intention Dataset (UCI). 
 
 Projeto ponta a ponta de Data Science (auditoria, EDA estatística e classificação binária) para prever se uma sessão de e-commerce resulta em compra (`Revenue`), utilizando o **Online Shoppers Purchasing Intention Dataset** (UCI Machine Learning Repository, ID `468`).
