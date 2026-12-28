@@ -3,12 +3,12 @@ Previsão de intenção de compra em e-commerce (EDA + ML) com o Online Shoppers
 
 Projeto ponta a ponta de Data Science (auditoria, EDA estatística e classificação binária) para prever se uma sessão de e-commerce resulta em compra (`Revenue`), utilizando o **Online Shoppers Purchasing Intention Dataset** (UCI Machine Learning Repository, ID `468`).
 
-> **Status:** Fase 1 concluída (auditoria, limpeza e checkpoint em Parquet).
+> **Status:** Fase 1 concluída (auditoria, limpeza e checkpoint dos dados processados em Parquet).
 
 ## Problema de negócio
-Identificar, com base no comportamento de navegação da sessão, visitantes com maior probabilidade de conversão — apoiando decisões como disparo de incentivo, recuperação de sessão ou remarketing.
+Identificar, com base no comportamento de navegação da sessão, visitantes com maior probabilidade de conversão, viabilizando decisões como disparo de incentivo, recuperação de sessão ou remarketing.
 
-A variável `PageValues` é preservada na base tratada **apenas para um experimento de ablação** nas próximas fases, ficando fora do modelo principal por risco de *target leakage* em cenários de previsão em tempo real.
+A variável `PageValues` é preservada na base tratada **apenas para um experimento** nas próximas fases, ficando fora do modelo principal para não enviesar o modelo principal.
 
 ## Estrutura atual
 ```text
@@ -41,7 +41,7 @@ ecommerce-purchase-intent/
 ## Como reproduzir a Fase 1
 1. Coloque `online_shoppers_intention.csv` em `data/raw/`.
 2. Instale as dependências (`pandas`, `numpy` e `pyarrow`).
-3. Execute `notebooks/01_auditoria_limpeza.ipynb` do início ao fim para gerar `data/processed/sessions_clean.parquet`.
+3. Execute `notebooks/limpeza.ipynb` do início ao fim para gerar `data/processed/sessions_clean.parquet`.
 
 ## Fonte dos dados
 - [Online Shoppers Purchasing Intention Dataset — UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets/Online+Shoppers+Purchasing+Intention+dataset) (DOI: `10.24432/C5F88Q`)
