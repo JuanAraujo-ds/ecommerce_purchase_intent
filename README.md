@@ -17,7 +17,7 @@ ecommerce-purchase-intent/
 │   ├── raw/online_shoppers_intention.csv
 │   └── processed/sessions_clean.parquet
 ├── notebooks/
-│   └── 01_auditoria_limpeza.ipynb
+│   └── limpeza.ipynb
 └── README.md
 ```
 
