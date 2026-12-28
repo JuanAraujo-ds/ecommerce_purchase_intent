@@ -3,7 +3,9 @@ Previsão de intenção de compra em e-commerce (EDA + ML) com o Online Shoppers
 
 Projeto ponta a ponta de Data Science (auditoria, EDA estatística e classificação binária) para prever se uma sessão de e-commerce resulta em compra (`Revenue`), utilizando o **Online Shoppers Purchasing Intention Dataset** (UCI Machine Learning Repository, ID `468`).
 
-> **Status:** Fase 1 concluída (auditoria, limpeza e checkpoint dos dados processados em Parquet).
+> **Status:**
+> - Fase 1 concluída (auditoria, limpeza e checkpoint dos dados processados em Parquet).
+> - Fase 2 em progresso (análise exploratória dos dados).
 
 ## Problema de negócio
 Identificar, com base no comportamento de navegação da sessão, visitantes com maior probabilidade de conversão, viabilizando decisões como disparo de incentivo, recuperação de sessão ou remarketing.
@@ -18,6 +20,7 @@ ecommerce-purchase-intent/
 │   └── processed/sessions_clean.parquet
 ├── notebooks/
 │   └── limpeza.ipynb
+│   └── analise_exploratoria.ipynb
 └── README.md
 ```
 
